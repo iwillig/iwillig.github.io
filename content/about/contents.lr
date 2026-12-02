@@ -2,7 +2,9 @@ title: About
 ---
 body:
 
-I'm a software engineer currently working at [Shortcut](https://shortcut.com) as a backend engineer, where I've been for ten years. I primarily work in Clojure, but have experience with Python, JavaScript, TypeScript and other languages.
+I'm a product engineer at OneProject, where I work primarily with TypeScript. Before that, I was a founding engineer at [Shortcut](https://shortcut.com), working mostly in Clojure. I also work with Python, JavaScript, and other languages.
+
+Outside of work, I'm interested in coding agents and tools for working with LLMs. You can find some of what I'm building on the [projects page](/projects/).
 
 I live in Brooklyn with my family. When I'm not coding, I enjoy cycling and relaxing in hammocks.
 

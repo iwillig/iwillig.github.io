@@ -4,19 +4,28 @@ title: Projects
 ---
 body:
 
-This is a collection of open-source projects I am currently working on (as of 2026). They are mostly focused on LLM Agents.
+Here are some projects I'm working on, mostly around coding agents and Clojure.
+
+## [Symbolic Tools](https://github.com/iwillig/symbolic-tools)
+
+Tools that turn a codebase into a Prolog database, so people and coding agents can ask questions about its structure.
+
+## [SCAM Agent](https://github.com/iwillig/scam-agent)
+
+A small, configurable coding agent for experimenting with and evaluating agents.
+
+## [System Prompt Builder](https://github.com/iwillig/system-prompt-builder)
+
+A tool for building and testing system prompts from reusable pieces.
 
 ## [Clojure System Prompt](https://github.com/iwillig/clojure-system-prompt)
 
-A specialized system prompt that improves LLM coding assistants when working with Clojure. Because niche languages receive far less training data than mainstream ones, LLMs often hallucinate nonexistent function names or produce non-idiomatic code. This prompt enforces REPL-first development — validating code in the Clojure REPL before writing it to disk — and provides explicit guidance on threading macros, functional patterns, and naming conventions. Compatible with Claude Code, pi Agent, and opencode. Includes Python-based token compression utilities that can reduce prompt size by up to 20x while preserving the essential instructions.
+A system prompt to help coding agents write idiomatic Clojure and work with the REPL.
 
 ## [Awesome Clojure LLM](https://github.com/iwillig/awesome-clojure-llm)
 
-A curated list of tools and libraries for integrating LLMs with Clojure development. Covers MCP server implementations, editor integrations (including Calva Backseat Driver for VS Code), Clojure libraries for building LLM applications, CLI tools, and recommended open-weight models. A one-stop reference for anyone doing AI-assisted Clojure development or building LLM-powered applications in Clojure.
+A collection of tools and resources for using LLMs with Clojure.
 
 ## [Agentic Engineering with Clojure](https://www.iwillig.me/agentic-engineering-with-clojure/)
 
-A manual making the case that Clojure's functional paradigm and REPL-driven workflow are unusually well-suited to the age of agentic development. Covers toolchain setup (OpenCode, pi Agent, Clojure MCP), REPL-based workflows with LLM agents, and testing strategies. Addresses both using agents to write Clojure and building agents in Clojure itself.
-
-
-
+A guide to using coding agents with Clojure, from setting up tools to working in the REPL.
