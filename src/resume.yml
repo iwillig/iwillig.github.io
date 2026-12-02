@@ -2,7 +2,7 @@
 title: Resume
 firstname: Ivan
 lastname: Willig
-jobtitle: Senior Software Engineer
+jobtitle: Product Engineer
 github: iwillig
 email: iwillig@gmail.com
 linkedin: ivan-willig-28435b10
@@ -22,15 +22,19 @@ language-skills:
   - PHP
 
 summary: >-
-  Proven senior software engineer and founding engineer at Shortcut
-  (formerly Clubhouse). Senior full-stack engineer with an in-depth
-  understanding of how to balance engineering and business needs.
-  Throughout my career, I have focused on building four types of
-  software: geospatial mapping applications, ad tech front-ends,
-  product management tools, and LLM-based agents.
+  Product engineer at OneProject, working primarily with TypeScript.
+  Previously a founding engineer at Shortcut (formerly Clubhouse).
+  Experience building product management tools, mapping applications,
+  ad tech front-ends, and LLM-based agents.
 
 experience:
-  - dates: March 2015 - Present
+  - dates: August 2026 - Present
+    employer: OneProject
+    title: Product Engineer
+    description: >-
+      Product engineering with a focus on TypeScript.
+
+  - dates: Started March 2015
     employer: Shortcut (formerly Clubhouse)
     title: Senior Software Engineer
     city: New York
