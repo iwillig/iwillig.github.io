@@ -30,6 +30,11 @@ build:
     pipenv run lektor build
     @echo "Site built successfully"
 
+# Build and check the generated site, including the feed and resume
+check-site: resume
+    pipenv run lektor build --output-path ./public
+    pipenv run python -m unittest discover -s tests -v
+
 # Build everything (resume + site)
 build-all: resume build
 

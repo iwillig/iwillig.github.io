@@ -2,21 +2,8 @@ title: Reflections on Software Engineering
 ---
 body:
 
-A technical blog documenting experiences, learnings, and observations
-about software engineering.
+I'm Ivan, a software engineer interested in how we build software and the tools we use to do it.
 
-I write about software design, functional programming, API design and
-more, with a focus on [Clojure](https://clojure.org/) and other
-languages including JavaScript, Python, TypeScript, Scheme, and SQL.
+I write about Clojure, TypeScript, coding agents, and whatever else I'm working on. I've spent time building product management tools and mapping software, and I enjoy working with databases like Datomic and PostgreSQL.
 
-I have worked extensively with both traditional "Relational"/SQL
-Database and non-traditional "NoSQL" databases. For the last ten years,
-I have used both [Datomic](https://www.datomic.com/) and
-[PostgreSQL](https://www.postgresql.org/).
-
-I also have worked extensively with the
-[PostGIS](https://postgis.net/) (and [Spatialite](https://www.gaia-gis.it/fossil/libspatialite/index)) spatial extensions to
-PostgreSQL and SQLite3.
-
-Check out the [blog](/blog/) for my latest posts, or learn more [about
-me](/about/).
+Read the [blog](/blog/), see my [projects](/projects/), or learn more [about me](/about/).

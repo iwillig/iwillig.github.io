@@ -14,9 +14,9 @@ permissions:
   pages: write
   id-token: write
 
-# Allow only one concurrent deployment
+# PR builds must not cancel production deployments or other PR builds.
 concurrency:
-  group: "pages"
+  group: pages-${{ github.event_name == 'pull_request' && github.event.pull_request.number || 'production' }}
   cancel-in-progress: true
 
 jobs:
@@ -42,7 +42,8 @@ jobs:
       - name: Install dependencies
         run: |
           pip install pipenv
-          pipenv install
+          pipenv verify
+          pipenv sync
 
       - name: Build resume with Pandoc
         run: |
@@ -51,6 +52,9 @@ jobs:
       - name: Build site with Lektor
         run: |
           pipenv run lektor build --output-path ./public
+
+      - name: Check generated site
+        run: pipenv run python -m unittest discover -s tests -v
 
       - name: Setup Pages
         uses: actions/configure-pages@v4
